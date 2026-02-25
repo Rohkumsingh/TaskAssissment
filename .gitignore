@@ -1,0 +1,10 @@
+# Backend
+event_management_backend/target/
+event_management_backend/.idea/
+
+# Frontend
+event-management-frontend/node_modules/
+event-management-frontend/dist/
+
+# System
+.DS_Store
